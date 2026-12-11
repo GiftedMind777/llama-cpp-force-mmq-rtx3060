@@ -1,0 +1,1 @@
+25d80b918e4432661726ef408b248005bebefe3f8e1ac722d55d0c5dcf2893e0  espacio-temporal/2026-12-11-rtx-3060-llama-cpp/mistral-7b-instruct-v0.2.Q4_0.gguf
